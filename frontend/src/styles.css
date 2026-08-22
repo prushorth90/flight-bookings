@@ -1,0 +1,34 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Newsreader:opsz,wght@6..72,600&display=swap");
+
+:root {
+  color: #202a2c;
+  background: #f5f0e8;
+  font-family: "DM Sans", sans-serif;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+main { min-height: 100vh; background: linear-gradient(145deg, #f5f0e8 30%, #dce8e4 100%); }
+nav { height: 72px; padding: 0 6vw; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #202a2c22; }
+.brand { color: inherit; font-family: "Newsreader", serif; font-size: 1.7rem; font-weight: 600; text-decoration: none; }
+.status { display: flex; gap: 8px; align-items: center; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; }
+.status span { width: 9px; height: 9px; border-radius: 50%; background: #d09d2d; }
+.status--online span { background: #25875e; }
+.status--offline span { background: #bd4a3a; }
+.hero { max-width: 980px; padding: 14vh 6vw 8vh; }
+.eyebrow { color: #bd4a3a; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+h1 { max-width: 780px; margin: 16px 0; font-family: "Newsreader", serif; font-size: clamp(3.4rem, 8vw, 7.5rem); font-weight: 600; line-height: 0.92; }
+.lede { max-width: 560px; color: #526062; font-size: 1.15rem; line-height: 1.6; }
+.search-shell { margin: 0 6vw; padding: 20px; display: grid; grid-template-columns: 1fr 1fr auto; gap: 1px; background: #202a2c; border: 1px solid #202a2c; box-shadow: 10px 10px 0 #d09d2d; }
+.search-shell div { min-width: 0; padding: 18px; background: #fffdf9; }
+.search-shell span { display: block; margin-bottom: 8px; color: #697577; font-size: 0.75rem; text-transform: uppercase; }
+.search-shell strong { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+button { min-height: 72px; padding: 0 28px; border: 0; background: #bd4a3a; color: white; font: 700 0.9rem "DM Sans", sans-serif; }
+button:disabled { cursor: not-allowed; opacity: 0.75; }
+
+@media (max-width: 700px) {
+  .hero { padding-top: 10vh; }
+  h1 { font-size: 3.8rem; }
+  .search-shell { grid-template-columns: 1fr; margin-bottom: 40px; }
+}
