@@ -6,7 +6,7 @@ A production-oriented monorepo foundation for flight search and booking. The ini
 
 ```text
 frontend/             React, TypeScript, and Vite
-backend/              FastAPI, SQLAlchemy 2, Pydantic, and Alembic
+backend/              Python FastAPI, SQLAlchemy 2, Pydantic, and Alembic
 spark-jobs/           Scala and Apache Spark workloads
 infrastructure/       Deployable infrastructure definitions
 .github/workflows/    CI checks and container publishing
